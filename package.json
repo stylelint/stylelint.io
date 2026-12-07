@@ -54,7 +54,7 @@
     "@stylelint/remark-preset": "^6.0.0",
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.11",
-    "awesome-stylelint": "https://github.com/stylelint/awesome-stylelint/tarball/e5a190f23b75fd2c2f9a5c74f0fb5428a7fd7e3c",
+    "awesome-stylelint": "https://github.com/stylelint/awesome-stylelint/tarball/889ab417a4e8967e1ed03613eea9dacdc1cebff3",
     "eslint": "^10.16.0",
     "eslint-config-stylelint": "^28.0.0",
     "lint-staged": "^17.6.3",
